@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026.12.13",
+    "day_of_week": "일",
+    "new_jobs_count": 0,
+    "total_jobs_count": 33648,
+    "crawled_at": "22:15 KST"
+  },
+  {
     "date": "2026.12.12",
     "day_of_week": "토",
     "new_jobs_count": 537,
